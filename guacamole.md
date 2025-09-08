@@ -1,6 +1,6 @@
 # Guacamole
 ## Ingredients 
 *1
-*2
+*20
 *3
 ## Instructions
